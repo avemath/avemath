@@ -1,6 +1,6 @@
 # Avery Matherne
 
-Computer Engineering graduate from LSU, starting an M.S. in Electrical and Computer Engineering with a focus on communications engineering and DSP. Also work as an oil and gas land agent — which is why one of my larger projects is a land research tool I built for my own use.
+Computer Engineering graduate from LSU, starting an M.S. in Electrical and Computer Engineering with a focus on communications engineering and DSP. Also work as an oil and gas land agent -- which is why one of my larger projects is a land research tool I built for my own use.
 
 ---
 
@@ -23,7 +23,7 @@ ESP32 firmware driving a 16×16 WS2812B LED matrix as an audio-reactive spectrum
 
 ---
 
-## Skills
+## Uses
 
 **Languages:** Python, MATLAB, C/C++, JavaScript, TypeScript, MicroPython  
 **Embedded / Hardware:** ESP32, Raspberry Pi 4B, Raspberry Pi Pico W, WS2812B LED matrices, ADALM-PLUTO SDR, FlySky RC systems, pneumatic solenoid control  
@@ -37,4 +37,4 @@ ESP32 firmware driving a 16×16 WS2812B LED matrix as an audio-reactive spectrum
 ## Connect
 
 - Email: averymatherne@gmail.com
-- LinkedIn: [linkedin.com/in/averymatherne](https://linkedin.com/in/averymatherne)
+- LinkedIn: [linkedin.com/in/avery-matherne](https://linkedin.com/in/avery-matherne)
