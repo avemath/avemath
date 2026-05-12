@@ -23,7 +23,7 @@ ESP32 firmware driving a 16×16 WS2812B LED matrix as an audio-reactive spectrum
 
 ---
 
-## Skills
+## Uses
 
 **Languages:** Python, MATLAB, C/C++, JavaScript, TypeScript, MicroPython  
 **Embedded / Hardware:** ESP32, Raspberry Pi 4B, Raspberry Pi Pico W, WS2812B LED matrices, ADALM-PLUTO SDR, FlySky RC systems, pneumatic solenoid control  
@@ -37,4 +37,4 @@ ESP32 firmware driving a 16×16 WS2812B LED matrix as an audio-reactive spectrum
 ## Connect
 
 - Email: averymatherne@gmail.com
-- LinkedIn: [linkedin.com/in/averymatherne](https://linkedin.com/in/averymatherne)
+- LinkedIn: [linkedin.com/in/avery-matherne](https://linkedin.com/in/avery-matherne)
